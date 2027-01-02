@@ -17,7 +17,7 @@ Daily 2-hour reps, Mon–Sat at 5:00 AM. Sunday is for revision.
 
 ## Folders
 - `logs/YYYY-MM/YYYY-MM-DD.md` – daily log (copy `logs/_template.md`)
-- `dsa/<pattern>/` – solutions grouped by pattern
+- `dsa/` – Java 21 + Gradle + Spring Boot project; one package per pattern, tests in `src/test` (see `dsa/README.md`)
 - `python/` – Python exercises
 - `ai-eng/` – HF course code + QA assistant work
 - `system-design/` – one note per concept
